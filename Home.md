@@ -31,6 +31,7 @@ A few examples of the installation of these dependencies are listed below.
 |-------|---------------------------------|-------|
 |JSON   |Build sylkie with json support   |ON     |
 |SECCOMP|Build sylkie with seccomp support|ON     |
+|DOCS   |Build sylkie doxygen docs        |OFF    |
 
 ## FAQ
 

@@ -10,7 +10,7 @@ A few examples of the installation of these dependencies are listed below.
 ### Ubuntu
 
 ```
-# apt-get install libjson-c-dev libseccomp-dev
+# apt-get install libjson-c-dev libseccomp-dev cmake3
 ```
 
 ### Arch Linux

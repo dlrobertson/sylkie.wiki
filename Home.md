@@ -1,1 +1,41 @@
 Welcome to the sylkie wiki!
+
+# Building
+
+It is recommended that `sylkie` is build with json and seccomp support.
+A few examples of the installation of these dependencies are listed below.
+
+## Dependencies
+
+### Ubuntu
+
+```
+# apt-get install libjson-c-dev libseccomp-dev
+```
+
+### Arch Linux
+
+```
+# pacman -S json-c libseccomp
+```
+
+### Gentoo
+
+```
+# emerge --ask json-c libseccomp
+```
+
+## Build Options
+
+|Option |Description                      |Default|
+|-------|---------------------------------|-------|
+|JSON   |Build sylkie with json support   |ON     |
+|SECCOMP|Build sylkie with seccomp support|ON     |
+
+## FAQ
+
+### Why write this?
+
+Learning is fun. I didn't know much about The ND protocol so I read
+[RFC 4861](https://tools.ietf.org/html/rfc4861) and this seemed like
+a good way to learn by practice.

@@ -33,10 +33,14 @@ A few examples of the installation of these dependencies are listed below.
 |SECCOMP       |Build sylkie with seccomp support|ON     |
 |BUILD\_DOCS   |Build sylkie doxygen docs        |OFF    |
 
-## FAQ
+# FAQ
 
-### Why write this?
+## Why write this?
 
 Learning is fun. I didn't know much about The ND protocol so I read
 [RFC 4861](https://tools.ietf.org/html/rfc4861) and this seemed like
 a good way to learn by practice.
+
+## How can I protect my IPv6 network from common address spoofing attacks?
+
+[RFC 3971](https://tools.ietf.org/html/rfc3971)

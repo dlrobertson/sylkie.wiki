@@ -27,12 +27,12 @@ A few examples of the installation of these dependencies are listed below.
 
 ## Build Options
 
-|Option        |Description                           |Default|
-|--------------|--------------------------------------|-------|
-|JSON          |Build sylkie with json support        |ON     |
-|SECCOMP       |Build sylkie with seccomp support     |ON     |
-|BUILD\_DOCS   |Build sylkie doxygen docs             |OFF    |
-|ENABLE\_TESTS |Build the test suite (requires gtest) |OFF    |
+|Option          |Description                           |Default|
+|----------------|--------------------------------------|-------|
+|ENABLE\_JSON    |Build sylkie with json support        |ON     |
+|ENABLE\_SECCOMP |Build sylkie with seccomp support     |ON     |
+|BUILD\_DOCS     |Build sylkie doxygen docs             |OFF    |
+|BUILD\_TESTS    |Build the test suite (requires gtest) |OFF    |
 
 ## Build Types
 
@@ -49,8 +49,12 @@ example the following would configure an address sanitized build.
 ```
 mkdir build
 cd ./build
-cmake -DCMAKE_BUILD_TYPE=ASAN ..
+cmake -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=ASAN ..
+make
+sudo make install
 ```
+
+# Advanced Usage
 
 # FAQ
 

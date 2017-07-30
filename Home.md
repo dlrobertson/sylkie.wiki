@@ -31,6 +31,8 @@ A few examples of the installation of these dependencies are listed below.
 |----------------|--------------------------------------|-------|
 |ENABLE\_JSON    |Build sylkie with json support        |ON     |
 |ENABLE\_SECCOMP |Build sylkie with seccomp support     |ON     |
+|ENABLE\_SETUID  |Install sylkie with the setuid bit set|OFF    |
+|ENABLE\_STATIC  |Statically link sylkie                |OFF    |
 |BUILD\_DOCS     |Build sylkie doxygen docs             |OFF    |
 |BUILD\_TESTS    |Build the test suite (requires gtest) |OFF    |
 

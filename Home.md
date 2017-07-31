@@ -16,13 +16,13 @@ A few examples of the installation of these dependencies are listed below.
 ### Arch Linux
 
 ```
-# pacman -S json-c libseccomp
+# pacman -S json-c libseccomp linux-headers git cmake
 ```
 
 ### Gentoo
 
 ```
-# emerge --ask json-c libseccomp
+# emerge --ask json-c libseccomp git cmake
 ```
 
 ## Build Options
